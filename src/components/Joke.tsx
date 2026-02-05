@@ -78,11 +78,11 @@ const Joke = () => {
           {jokeData && (
             <Box>
               <Typography variant="body1" sx={{ fontWeight: "bold" }}>
-                {jokeData?.punchline}
+                {jokeData?.setup}
               </Typography>
               <Typography variant="body2" sx={{ marginTop: "10px" }}>
                 {" "}
-                <i> {jokeData?.setup}</i>
+                <i> {jokeData?.punchline}</i>
               </Typography>
             </Box>
           )}
